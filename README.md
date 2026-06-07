@@ -15,7 +15,7 @@
   <img src="https://img.shields.io/badge/SQLite-embedded-003B57?style=flat-square&logo=sqlite&logoColor=white"/>
   <img src="https://img.shields.io/badge/tests-20%20passed-brightgreen?style=flat-square"/>
   <img src="https://img.shields.io/badge/License-MIT-green?style=flat-square"/>
-  <img src="https://github.com/AbhayArya1/argus/actions/workflows/ci.yml/badge.svg"/>
+  <img src="https://img.shields.io/github/actions/workflow/status/AbhayArya1/argus/ci.yml?style=flat-square&label=CI"/>
 </p>
 
 ---
