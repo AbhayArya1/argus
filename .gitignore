@@ -1,0 +1,67 @@
+# ── Project specific ──────────────────────────────────────────────────────
+
+# Database — never commit the actual DB
+data/
+*.db
+*.db-journal
+*.db-shm
+*.db-wal
+
+# Environment — .env has secrets, .env.example is safe to commit
+.env
+
+# Demo runtime flags — temporary files created during demo
+demo/.last_key
+demo/.force_500
+
+# Virtual environment
+.venv/
+venv/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# ── Python standard ───────────────────────────────────────────────────────
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[codz]
+*$py.class
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+*.egg
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.coverage
+.coverage.*
+.pytest_cache/
+coverage.xml
+*.cover
+
+# Environments
+.envrc
+ENV/
+env/
+
+# Type checkers
+.mypy_cache/
+.dmypy.json
+.pyre/
+.pytype/
+
+# Misc
+*.log
+*.spec
+*.manifest
+.ruff_cache/
+cython_debug/
