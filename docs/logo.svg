@@ -1,22 +1,65 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 80">
-  <!-- Background -->
-  <rect width="320" height="80" rx="10" fill="#0d1117"/>
+<svg width="100%" viewBox="0 0 680 320" role="img" style="" xmlns="http://www.w3.org/2000/svg">
+  <title style="fill:rgb(0, 0, 0);stroke:none;color:rgb(255, 255, 255);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:&quot;Anthropic Sans&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto">Argus logo</title>
+  <desc style="fill:rgb(0, 0, 0);stroke:none;color:rgb(255, 255, 255);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:&quot;Anthropic Sans&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto">Argus idempotency proxy — filled shield with glowing central eye cutout</desc>
 
-  <!-- Eye icon — Argus the 100-eyed guardian -->
-  <ellipse cx="40" cy="40" rx="22" ry="14" fill="none" stroke="#58a6ff" stroke-width="2"/>
-  <circle cx="40" cy="40" r="7" fill="#58a6ff"/>
-  <circle cx="40" cy="40" r="3" fill="#0d1117"/>
-  <!-- small eye dots around main eye -->
-  <circle cx="22" cy="30" r="2" fill="#58a6ff" opacity="0.5"/>
-  <circle cx="58" cy="30" r="2" fill="#58a6ff" opacity="0.5"/>
-  <circle cx="22" cy="50" r="2" fill="#58a6ff" opacity="0.5"/>
-  <circle cx="58" cy="50" r="2" fill="#58a6ff" opacity="0.5"/>
-  <circle cx="18" cy="40" r="1.5" fill="#58a6ff" opacity="0.4"/>
-  <circle cx="62" cy="40" r="1.5" fill="#58a6ff" opacity="0.4"/>
+  <defs>
+    <radialGradient id="shieldglow" cx="50%" cy="48%" r="52%">
+      <stop offset="0%" stop-color="#1a3a5c"/>
+      <stop offset="100%" stop-color="#0a1628"/>
+    </radialGradient>
+    <radialGradient id="eyeglow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#58a6ff" stop-opacity="0.6"/>
+      <stop offset="60%" stop-color="#58a6ff" stop-opacity="0.15"/>
+      <stop offset="100%" stop-color="#58a6ff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="pupilglow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#a0c8ff"/>
+      <stop offset="100%" stop-color="#58a6ff"/>
+    </radialGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="3.5" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
 
-  <!-- Name -->
-  <text x="80" y="48" font-family="monospace" font-size="32" font-weight="bold" fill="#58a6ff">argus</text>
+  <!-- Shield filled -->
+  <path d="M340 22 L438 62 L438 152 Q438 218 340 248 Q242 218 242 152 L242 62 Z" fill="url(#shieldglow)" stroke="#58a6ff" stroke-width="2" stroke-linejoin="round" style="stroke:rgb(88, 166, 255);color:rgb(255, 255, 255);stroke-width:2px;stroke-linecap:butt;stroke-linejoin:round;opacity:1;font-family:&quot;Anthropic Sans&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto"/>
 
-  <!-- Tagline -->
-  <text x="82" y="66" font-family="monospace" font-size="11" fill="#8b949e">idempotency proxy</text>
+  <!-- Shield inner accent line -->
+  <path d="M340 38 L422 72 L422 152 Q422 208 340 232 Q258 208 258 152 L258 72 Z" fill="none" stroke="#58a6ff" stroke-width="0.6" stroke-linejoin="round" opacity="0.25" style="fill:none;stroke:rgb(88, 166, 255);color:rgb(255, 255, 255);stroke-width:0.6px;stroke-linecap:butt;stroke-linejoin:round;opacity:0.25;font-family:&quot;Anthropic Sans&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto"/>
+
+  <!-- Glow bloom behind eye -->
+  <ellipse cx="340" cy="138" rx="52" ry="38" fill="url(#eyeglow)" style="stroke:none;color:rgb(255, 255, 255);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:&quot;Anthropic Sans&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto"/>
+
+  <!-- Eye bg cutout -->
+  <path d="M290 138 Q315 108 340 108 Q365 108 390 138 Q365 168 340 168 Q315 168 290 138 Z" fill="#0a1628" style="fill:rgb(10, 22, 40);stroke:none;color:rgb(255, 255, 255);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:&quot;Anthropic Sans&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto"/>
+
+  <!-- Eye outline -->
+  <path d="M290 138 Q315 108 340 108 Q365 108 390 138 Q365 168 340 168 Q315 168 290 138 Z" fill="none" stroke="#58a6ff" stroke-width="1.8" filter="url(#glow)" style="fill:none;stroke:rgb(88, 166, 255);color:rgb(255, 255, 255);stroke-width:1.8px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:&quot;Anthropic Sans&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto"/>
+
+  <!-- Upper eyelid crease -->
+  <path d="M298 126 Q340 114 382 126" fill="none" stroke="#58a6ff" stroke-width="0.7" opacity="0.35" style="fill:none;stroke:rgb(88, 166, 255);color:rgb(255, 255, 255);stroke-width:0.7px;stroke-linecap:butt;stroke-linejoin:miter;opacity:0.35;font-family:&quot;Anthropic Sans&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto"/>
+
+  <!-- Iris outer ring -->
+  <circle cx="340" cy="138" r="18" fill="none" stroke="#58a6ff" stroke-width="1" opacity="0.45" filter="url(#glow)" style="fill:none;stroke:rgb(88, 166, 255);color:rgb(255, 255, 255);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:0.45;font-family:&quot;Anthropic Sans&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto"/>
+
+  <!-- Iris inner ring -->
+  <circle cx="340" cy="138" r="12" fill="none" stroke="#58a6ff" stroke-width="0.8" opacity="0.3" style="fill:none;stroke:rgb(88, 166, 255);color:rgb(255, 255, 255);stroke-width:0.8px;stroke-linecap:butt;stroke-linejoin:miter;opacity:0.3;font-family:&quot;Anthropic Sans&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto"/>
+
+  <!-- Pupil -->
+  <circle cx="340" cy="138" r="7" fill="url(#pupilglow)" filter="url(#glow)" style="stroke:none;color:rgb(255, 255, 255);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:&quot;Anthropic Sans&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto"/>
+
+  <!-- Pupil core dark -->
+  <circle cx="340" cy="138" r="3.5" fill="#0d1117" style="fill:rgb(13, 17, 23);stroke:none;color:rgb(255, 255, 255);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:&quot;Anthropic Sans&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto"/>
+
+  <!-- Specular highlights -->
+  <circle cx="344" cy="134" r="2.5" fill="white" opacity="0.55" style="fill:rgb(255, 255, 255);stroke:none;color:rgb(255, 255, 255);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:0.55;font-family:&quot;Anthropic Sans&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto"/>
+  <circle cx="337" cy="143" r="1.1" fill="white" opacity="0.2" style="fill:rgb(255, 255, 255);stroke:none;color:rgb(255, 255, 255);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:0.2;font-family:&quot;Anthropic Sans&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto"/>
+
+  <!-- ARGUS wordmark — moved down with more breathing room -->
+  <text x="340" y="286" text-anchor="middle" font-family="monospace" font-size="40" font-weight="700" fill="#58a6ff" letter-spacing="10" style="fill:rgb(88, 166, 255);stroke:none;color:rgb(255, 255, 255);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:monospace;font-size:40px;font-weight:700;text-anchor:middle;dominant-baseline:auto">ARGUS</text>
+
+  <!-- tagline -->
+  <text x="340" y="306" text-anchor="middle" font-family="monospace" font-size="11" fill="#8b949e" letter-spacing="3.5" style="fill:rgb(139, 148, 158);stroke:none;color:rgb(255, 255, 255);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:monospace;font-size:11px;font-weight:400;text-anchor:middle;dominant-baseline:auto">IDEMPOTENCY PROXY</text>
+
 </svg>
